@@ -1,0 +1,20 @@
+{
+  "server": "localhost",
+  "port": 8080,
+  "proxyUrl": "ws://localhost:8080",
+  "apiUrl": "http://localhost:8080/api",
+  "version": "1.16.5",
+  "defaultUsername": "Player",
+  "production": {
+    "proxyUrl": "wss://mc-web-stack-backend.onrender.com",
+    "apiUrl": "https://mc-web-stack-backend.onrender.com/api"
+  },
+  "options": {
+    "viewDistance": 6,
+    "fov": 75,
+    "invertMouse": false,
+    "mouseSensitivity": 0.002,
+    "soundVolume": 0.8,
+    "showFps": true
+  }
+}

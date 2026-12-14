@@ -1,0 +1,11 @@
+{
+  "name": "mc-web-stack-frontend",
+  "version": "1.0.0",
+  "description": "Original Minecraft Java Edition running in the browser",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node -e \"const fs = require('fs'); fs.mkdirSync('dist', { recursive: true }); if (fs.existsSync('index.html')) fs.copyFileSync('index.html', 'dist/index.html'); if (fs.existsSync('config.json')) fs.copyFileSync('config.json', 'dist/config.json'); console.log('Static dist build ready for Vercel.');\""
+  }
+}
